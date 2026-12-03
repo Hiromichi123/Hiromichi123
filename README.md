@@ -40,6 +40,7 @@
   <tr>
     <td align="center">Gentoo</td>
     <td align="center">Ubuntu</td>
+    <td align="center">Armbian</td>
     <td align="center">Linux</td>
     <td align="center">ROS</td>
     <td align="center">ROS2</td>
@@ -47,6 +48,7 @@
   <tr>
     <td align="center"><img src="./assets/icons/gentoo-plain.svg" width="58" height="58" alt="Gentoo" /></td>
     <td align="center"><img src="./assets/icons/ubuntu-spin.svg" width="58" height="58" alt="Ubuntu" /></td>
+    <td align="center"><img src="./assets/icons/armbian.svg" width="58" height="58" alt="Armbian" /></td>
     <td align="center"><img src="https://github.com/nikhilpatidar01/nikhilpatidar01/blob/Master/Images/LINUX.png" width="58" height="58" alt="Linux" /></td>
     <td align="center"><img src="./assets/icons/ros-original.svg" width="58" height="58" alt="ROS" /></td>
     <td align="center"><img src="./assets/icons/ros-original-wordmark.svg" width="58" height="58" alt="ROS2" /></td>
