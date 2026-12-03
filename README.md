@@ -24,13 +24,13 @@
     <td align="center">JavaScript</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="58" height="58" alt="C" /></td>
-    <td align="center"><img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="58" height="58" alt="C++" /></td>
-    <td align="center"><img src="https://techstack-generator.vercel.app/python-icon.svg" width="58" height="58" alt="Python" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="58" height="58" alt="Rust" /></td>
-    <td align="center"><img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="58" height="58" alt="C#" /></td>
-    <td align="center"><img src="https://go.dev/images/go-logo-blue.svg" width="58" height="58" alt="Golang" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="58" height="58" alt="JavaScript" /></td>
+    <td align="center"><img src="./assets/icons/c-original.svg" width="58" height="58" alt="C" /></td>
+    <td align="center"><img src="./assets/icons/cpp-icon.svg" width="58" height="58" alt="C++" /></td>
+    <td align="center"><img src="./assets/icons/python-icon.svg" width="58" height="58" alt="Python" /></td>
+    <td align="center"><img src="./assets/icons/rust-animated.svg" width="58" height="58" alt="Rust" /></td>
+    <td align="center"><img src="./assets/icons/csharp-icon.svg" width="58" height="58" alt="C#" /></td>
+    <td align="center"><img src="./assets/icons/go-animated.svg" width="58" height="58" alt="Golang" /></td>
+    <td align="center"><img src="./assets/icons/javascript-original.svg" width="58" height="58" alt="JavaScript" /></td>
   </tr>
 </table>
 
@@ -45,11 +45,11 @@
     <td align="center">ROS2</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gentoo/gentoo-plain.svg" width="58" height="58" alt="Gentoo" /></td>
+    <td align="center"><img src="./assets/icons/gentoo-plain.svg" width="58" height="58" alt="Gentoo" /></td>
     <td align="center"><img src="https://github.com/nikhilpatidar01/nikhilpatidar01/blob/Master/Images/Ubuntu.png" width="58" height="58" alt="Ubuntu" /></td>
     <td align="center"><img src="https://github.com/nikhilpatidar01/nikhilpatidar01/blob/Master/Images/LINUX.png" width="58" height="58" alt="Linux" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ros/ros-original.svg" width="58" height="58" alt="ROS" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ros/ros-original-wordmark.svg" width="58" height="58" alt="ROS2" /></td>
+    <td align="center"><img src="./assets/icons/ros-original.svg" width="58" height="58" alt="ROS" /></td>
+    <td align="center"><img src="./assets/icons/ros-original-wordmark.svg" width="58" height="58" alt="ROS2" /></td>
   </tr>
 </table>
 
@@ -69,14 +69,14 @@
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/snomiao/ComfyUI-Logos/main/png/App%20logo%20-%20C%20(Blue).png" width="58" height="58" alt="ComfyUI" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/threejs/threejs-original.svg" width="58" height="58" alt="Three.js" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/YannHS/aero-dot-org-website/master/static/img/sponsors/solidworks.svg" width="58" height="58" alt="SolidWorks" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nvidia.svg" width="58" height="58" alt="Isaac" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="58" height="58" alt="VSCode" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gazebo/gazebo-original.svg" width="58" height="58" alt="Gazebo" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="58" height="58" alt="OpenCV" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" width="58" height="58" alt="Unity" /></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="58" height="58" alt="Git" /></td>
+    <td align="center"><img src="./assets/icons/threejs-original.svg" width="58" height="58" alt="Three.js" /></td>
+    <td align="center"><img src="./assets/icons/solidworks.svg" width="58" height="58" alt="SolidWorks" /></td>
+    <td align="center"><img src="./assets/icons/nvidia-breathing-green.svg" width="58" height="58" alt="Isaac" /></td>
+    <td align="center"><img src="./assets/icons/vscode-original.svg" width="58" height="58" alt="VSCode" /></td>
+    <td align="center"><img src="./assets/icons/gazebo-original.svg" width="58" height="58" alt="Gazebo" /></td>
+    <td align="center"><img src="./assets/icons/opencv-spin.svg" width="58" height="58" alt="OpenCV" /></td>
+    <td align="center"><img src="./assets/icons/unity-original.svg" width="58" height="58" alt="Unity" /></td>
+    <td align="center"><img src="./assets/icons/git-original.svg" width="58" height="58" alt="Git" /></td>
   </tr>
 </table>
 
