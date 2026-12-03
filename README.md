@@ -30,7 +30,7 @@
     <td align="center"><img src="./assets/icons/rust-animated.svg" width="58" height="58" alt="Rust" /></td>
     <td align="center"><img src="./assets/icons/csharp-icon.svg" width="58" height="58" alt="C#" /></td>
     <td align="center"><img src="./assets/icons/go-animated.svg" width="58" height="58" alt="Golang" /></td>
-    <td align="center"><img src="./assets/icons/javascript-original.svg" width="58" height="58" alt="JavaScript" /></td>
+    <td align="center"><img src="./assets/icons/js.svg" width="58" height="58" alt="JavaScript" /></td>
   </tr>
 </table>
 
@@ -69,14 +69,14 @@
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/snomiao/ComfyUI-Logos/main/png/App%20logo%20-%20C%20(Blue).png" width="58" height="58" alt="ComfyUI" /></td>
-    <td align="center"><img src="./assets/icons/threejs-original.svg" width="58" height="58" alt="Three.js" /></td>
+    <td align="center"><img src="./assets/icons/threejs.svg" width="58" height="58" alt="Three.js" /></td>
     <td align="center"><img src="./assets/icons/solidworks.svg" width="58" height="58" alt="SolidWorks" /></td>
     <td align="center"><img src="./assets/icons/nvidia-breathing-green.svg" width="58" height="58" alt="Isaac" /></td>
     <td align="center"><img src="./assets/icons/vscode-original.svg" width="58" height="58" alt="VSCode" /></td>
     <td align="center"><img src="./assets/icons/gazebo-original.svg" width="58" height="58" alt="Gazebo" /></td>
     <td align="center"><img src="./assets/icons/opencv-spin.svg" width="58" height="58" alt="OpenCV" /></td>
     <td align="center"><img src="./assets/icons/unity-original.svg" width="58" height="58" alt="Unity" /></td>
-    <td align="center"><img src="./assets/icons/git-original.svg" width="58" height="58" alt="Git" /></td>
+    <td align="center"><img src="./assets/icons/git.svg" width="58" height="58" alt="Git" /></td>
   </tr>
 </table>
 
